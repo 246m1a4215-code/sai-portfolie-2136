@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo-container">
+        <img src="logo.png" alt="Logo" class="logo-img">
+        <h2 class="logo-text">G Sai</h2>
+    </div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="login.html">Login</a></li>
+    </ul>>
+</nav>
+
+
+<section id="home" class="hero">
+    <h1>Hello, I'm <span>G Sai</span></h1>
+    <p>Web Developer | Student</p>
+    <a href="login.html" class="btn">View Certificates</a>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+
+    <div class="skill">
+        <p>HTML</p>
+        <div class="bar"><div style="width:90%"></div></div>
+    </div>
+
+    <div class="skill">
+        <p>CSS</p>
+        <div class="bar"><div style="width:80%"></div></div>
+    </div>
+
+    <div class="skill">
+        <p>JavaScript</p>
+        <div class="bar"><div style="width:70%"></div></div>
+    </div>
+
+</section>
+<script src="script.js"></script>
+<script>
+    checkLogin();
+</script>
+<button onclick="logout()">Logout</button>
+</body>
+</html>

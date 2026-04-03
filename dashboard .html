@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Certificates</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="title">My Certificates</h1>
+
+<div class="cards">
+
+    <div class="card">
+        <h3>SSC</h3>
+        <input type="file" onchange="uploadFile(event, 'SSC')">
+        <div id="ssc"></div>
+    </div>
+
+    <div class="card">
+        <h3>Intermediate</h3>
+        <input type="file" onchange="uploadFile(event, 'INTER')">
+        <div id="inter"></div>
+    </div>
+
+    <div class="card">
+        <h3>B.Tech</h3>
+        <input type="file" onchange="uploadFile(event, 'B tech')">
+        <div id="btech"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
